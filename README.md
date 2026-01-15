@@ -1,6 +1,6 @@
 # Lernperiode-13
 
-In dieser Lernperiode möchte ich mich mehr mit Cybersecurity Tools beschäftigen, sowie mit Kali Linux. Ich habe Kali Linux bereits benutzt und kenne die Tools und die Grundlagen, jedoch kann ich mit diesen Sachen noch nichts anfangen.
+In dieser Lernperiode möchte ich mich mehr mit Cybersecurity Tools beschäftigen, sowie mit Kali Linux. Ich habe Kali Linux bereits benutzt und kenne die Tools und die Grundlagen, jedoch kann ich damit noch nichts anfangen.
 
 09.01.2026
 - [x] Administratives erledigen
